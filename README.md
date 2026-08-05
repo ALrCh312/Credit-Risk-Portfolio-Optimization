@@ -119,9 +119,10 @@ Accounts are flagged as high risk (`EWS_Triggered = 1`) when Cash Flow Volatilit
 ## 📁 Repository Structure
 
 ```text
-├── digital_lending_portfolio_data.csv                   # Synthetic master portfolio dataset (6,000 records)
-├── portfolio_optimization.ipynb                         # Full reproducible data generation & analysis notebook
-├── Portfolio Optimization presentation deck_Alok_Ranjan.pdf # Executive slide deck for senior leadership
+├── .gitignore                                           # Git ignore configuration rules
 ├── Credit Policy Recommendation Report Alok Ranjan.pdf   # Complete institutional risk & policy audit report
 ├── LICENSE                                              # MIT License
-└── README.md                                            # Executive overview & documentation
+├── Portfolio Optimization presentation deck_Alok_Ranjan.pdf # Executive slide deck for senior leadership
+├── README.md                                            # Executive overview & documentation
+├── portfolio_optimization.ipynb                         # Full reproducible data generation & analysis notebook
+└── requirements.txt                                     # Project dependencies
